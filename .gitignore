@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+
+.env
+.env.local
+
+*.log
+
+.vscode/
+
+npm-debug.log*
+
+android/
+ios/

@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SAIT Lost & Found",
+    "slug": "sait-lost-found",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#003B6F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ca.sait.lostfound"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#003B6F"
+      },
+      "package": "ca.sait.lostfound"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow SAIT Lost & Found to access your photos.",
+          "cameraPermission": "Allow SAIT Lost & Found to use your camera."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
